@@ -62,18 +62,6 @@ La aplicación ya está publicada y no hace falta instalar nada: https://yerrytc
 
 Se despliega sola con GitHub Actions en GitHub Pages cada vez que se hace push a `main`, después de que pasan las pruebas.
 
-## Ejecución local (opcional)
-
-Solo es necesaria para desarrollar o probar cambios en el propio equipo:
-
-```
-npm install
-npm test
-npm start
-```
-
-La aplicación local queda en `http://localhost:8080` y solo se abre en el equipo donde se ejecuta.
-
 ## Procedimiento
 
 ### 1. Estructura del proyecto
