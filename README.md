@@ -1,10 +1,15 @@
 # Biblioteca en conversación: SQL Chatbot App
 
-Nombre: Yerry Maycol Tarqui Collatupa
+Integrantes:
 
-Integrantes del grupo: Yerry Maycol Tarqui Collatupa y Milton H Flores
+* Yerry Maycol Tarqui Collatupa
+* Milton H Flores
 
-Curso: Base de Datos II (SI783), Universidad Privada de Tacna. Actividad Grupal 01-U3: SQL Chatbot App development.
+Actividad Grupal 01-U3: SQL Chatbot App development.
+
+Curso: Base de Datos II (SI783), Universidad Privada de Tacna.
+
+Docente: Patrick Cuadros Quiroga
 
 ## Descripción
 
