@@ -56,7 +56,15 @@ servidor.mjs       servidor local sin dependencias
 evidencias/        capturas del procedimiento
 ```
 
-## Ejecución local
+## Aplicación desplegada
+
+La aplicación ya está publicada y no hace falta instalar nada: https://yerrytc.github.io/tg1-u3-sql-chatbot-yerrytc/
+
+Se despliega sola con GitHub Actions en GitHub Pages cada vez que se hace push a `main`, después de que pasan las pruebas.
+
+## Ejecución local (opcional)
+
+Solo es necesaria para desarrollar o probar cambios en el propio equipo:
 
 ```
 npm install
@@ -64,7 +72,7 @@ npm test
 npm start
 ```
 
-La aplicación queda en http://localhost:8080.
+La aplicación local queda en `http://localhost:8080` y solo se abre en el equipo donde se ejecuta.
 
 ## Procedimiento
 
