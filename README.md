@@ -2,6 +2,8 @@
 
 Nombre: Yerry Maycol Tarqui Collatupa
 
+Integrantes del grupo: Yerry Maycol Tarqui Collatupa y Milton H Flores
+
 Curso: Base de Datos II (SI783), Universidad Privada de Tacna. Actividad Grupal 01-U3: SQL Chatbot App development.
 
 ## Descripción
