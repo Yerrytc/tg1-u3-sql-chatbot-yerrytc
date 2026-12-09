@@ -20,6 +20,7 @@ El chatbot interpreta el lenguaje natural con reglas (expresiones regulares y re
 ## Enlaces
 
 * Aplicación publicada: https://yerrytc.github.io/tg1-u3-sql-chatbot-yerrytc/
+* Video en YouTube: https://youtu.be/onVJedplVgE
 * Repositorio público: https://github.com/Yerrytc/tg1-u3-sql-chatbot-yerrytc
 * Despliegue automático: https://github.com/Yerrytc/tg1-u3-sql-chatbot-yerrytc/actions
 
