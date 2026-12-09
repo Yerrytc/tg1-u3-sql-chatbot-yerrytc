@@ -96,11 +96,11 @@ Ejecución de `npm test` con las 24 pruebas aprobadas.
 
 ![paso04](evidencias/paso04_pruebas_npm_test.png)
 
-### 5. Commit
+### 5. Historial de commits
 
-Primer commit del proyecto con `git add .` y `git commit -m "TG1-U3 - Version 1"`.
+Cada cambio del proyecto se guardó con `git add` y un commit llamado `TG1-U3 - Version N`. El historial (`git log --oneline`) muestra las versiones del proyecto.
 
-![paso05](evidencias/paso05_commit_version1.png)
+![paso05](evidencias/paso05_historial_commits.png)
 
 ### 6. Repositorio público y GitHub Pages
 
