@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import initSqlJs from 'sql.js';
-import { crearBase } from '../js/datos.js';
-import { prepararBase, responder } from '../js/chatbot.js';
+import { crearBase } from '../chatbot-app/datos.js';
+import { prepararBase, responder } from '../chatbot-app/chatbot.js';
 
 const SQL = await initSqlJs();
 

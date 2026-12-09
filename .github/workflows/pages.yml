@@ -37,7 +37,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: |
           mkdir sitio
-          cp -r index.html css js vendor sitio/
+          cp -r index.html css chatbot-app vendor sitio/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sitio

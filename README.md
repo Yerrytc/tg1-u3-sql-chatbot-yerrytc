@@ -26,9 +26,9 @@ El chatbot interpreta el lenguaje natural con reglas (expresiones regulares y re
 
 ## Arquitectura
 
-* **Interfaz:** HTML, CSS y JavaScript sin frameworks (`index.html`, `css/estilos.css`, `js/app.js`).
+* **Interfaz:** HTML, CSS y JavaScript sin frameworks (`index.html`, `css/estilos.css`, `chatbot-app/app.js`).
 * **Base de datos:** SQLite compilado a WebAssembly con [sql.js](https://github.com/sql-js/sql.js). Las tablas son `libros`, `socios` y `prestamos`. Los cambios se guardan en el navegador (localStorage) y el botón "Reiniciar datos" restaura los datos de ejemplo.
-* **Chatbot:** `js/chatbot.js` normaliza la frase (sin tildes ni mayúsculas), detecta la intención y las entidades, arma la sentencia SQL con parámetros y la ejecuta dentro de una transacción.
+* **Chatbot:** `chatbot-app/chatbot.js` normaliza la frase (sin tildes ni mayúsculas), detecta la intención y las entidades, arma la sentencia SQL con parámetros y la ejecuta dentro de una transacción.
 * **Pruebas:** 24 pruebas automáticas con `node:test` en `test/chatbot.test.mjs`.
 * **Despliegue:** GitHub Actions ejecuta las pruebas y publica el sitio en GitHub Pages en cada push a `main` (`.github/workflows/pages.yml`).
 
@@ -54,9 +54,9 @@ Escribir "ayuda" en el chat muestra más ejemplos.
 ```
 index.html
 css/estilos.css
-js/app.js          interfaz y persistencia
-js/chatbot.js      interprete de lenguaje natural
-js/datos.js        esquema y datos de ejemplo
+chatbot-app/app.js          interfaz y persistencia
+chatbot-app/chatbot.js      interprete de lenguaje natural
+chatbot-app/datos.js        esquema y datos de ejemplo
 vendor/            sql.js (sql-wasm.js y sql-wasm.wasm)
 test/chatbot.test.mjs
 servidor.mjs       servidor local sin dependencias
@@ -80,7 +80,7 @@ Proyecto abierto en Visual Studio Code con las carpetas del repositorio.
 
 ### 2. Código del chatbot
 
-Archivo `js/chatbot.js`, donde se normaliza la frase y se detectan las intenciones.
+Archivo `chatbot-app/chatbot.js`, donde se normaliza la frase y se detectan las intenciones.
 
 ![paso02](evidencias/paso02_codigo_chatbot.png)
 
